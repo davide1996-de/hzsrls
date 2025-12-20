@@ -1,25 +1,191 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HZ SRLS | Agenzia di Lavoro & Facchinaggio</title>
-  <meta name="description" content="HZ SRLS - Agenzia di lavoro specializzata in facchinaggio e fornitura di personale per aziende. Facchini, magazzinieri, saldatori e metalmeccanici.">
-  <meta name="keywords" content="facchinaggio, agenzia lavoro, manodopera, magazzinieri, saldatori, metalmeccanica, gabbioni, logistica, HZ SRLS, Savignano sul Panaro">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HZ SRLS | Agenzia di lavoro e facchinaggio</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f2f4f7;
+  color:#222;
+  font-size:20px;
+}
+
+header{
+  background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color:white;
+  padding:80px 20px;
+  text-align:center;
+}
+
+header h1{
+  font-size:52px;
+  margin-bottom:15px;
+}
+
+header p{
+  font-size:24px;
+}
+
+section{
+  max-width:1200px;
+  margin:auto;
+  padding:60px 20px;
+}
+
+.box{
+  background:white;
+  padding:40px;
+  border-radius:14px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+  margin-bottom:40px;
+}
+
+h2{
+  font-size:36px;
+  color:#203a43;
+  margin-bottom:20px;
+}
+
+ul li{
+  margin-bottom:12px;
+  font-size:22px;
+}
+
+label{
+  display:block;
+  margin-top:20px;
+  font-weight:bold;
+}
+
+input, textarea{
+  width:100%;
+  padding:15px;
+  margin-top:8px;
+  font-size:18px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+button{
+  margin-top:25px;
+  padding:18px;
+  width:100%;
+  font-size:22px;
+  background:#25d366;
+  color:white;
+  border:none;
+  border-radius:50px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#1ebe5d;
+}
+
+footer{
+  background:#203a43;
+  color:white;
+  text-align:center;
+  padding:40px 20px;
+  font-size:18px;
+}
+
+/* Bottone WhatsApp fisso */
+.whatsapp-float{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  background:#25d366;
+  color:white;
+  padding:18px 22px;
+  border-radius:50px;
+  font-size:22px;
+  text-decoration:none;
+  box-shadow:0 6px 20px rgba(0,0,0,0.3);
+}
+</style>
 </head>
-<body style="font-family:Arial;margin:40px;">
-<h1>HZ SRLS – Agenzia di lavoro e facchinaggio</h1>
 
-<img src="https://raw.githubusercontent.com/Undraw-Illustrations/undraw-illustrations/master/static/undraw_office_work_g3f6.svg" 
-     alt="Agenzia di lavoro" style="width:100%;max-width:520px;display:block;margin:20px auto;">
+<body>
 
-<p>Facchinaggio professionale, operai per aziende, magazzinieri, saldatori, metalmeccanici.</p>
-<p>Sito pronto per pubblicazione. Versione funzionante.</p>
+<header>
+<h1>HZ SRLS</h1>
+<p>Agenzia di lavoro e facchinaggio professionale</p>
+</header>
 
-<p><strong>Sede:</strong> Via Claudia 5786, 41056 Savignano sul Panaro (MO)<br>
-<strong>Telefono:</strong> +39 366 420 1255<br>
-<strong>Email:</strong> hzsrls2022@legalmail.it<br>
-<strong>P.IVA:</strong> 04055540365</p>
+<section>
+
+<div class="box">
+<h2>Chi siamo</h2>
+<p>
+HZ SRLS è un’agenzia di lavoro specializzata nel facchinaggio e nella fornitura
+di operai qualificati per aziende di ogni settore.
+Offriamo personale per periodi brevi o continuativi.
+</p>
+</div>
+
+<div class="box">
+<h2>I nostri servizi</h2>
+<ul>
+<li>Facchinaggio industriale e logistico</li>
+<li>Fornitura operai per aziende</li>
+<li>Magazzinieri</li>
+<li>Operai metalmeccanici</li>
+<li>Saldatori</li>
+<li>Supporto produzione</li>
+</ul>
+</div>
+
+<div class="box">
+<h2>Richiedi informazioni</h2>
+
+<form onsubmit="inviaWhatsApp(); return false;">
+<label>Nome azienda / Nome</label>
+<input type="text" id="nome" required>
+
+<label>Telefono</label>
+<input type="text" id="telefono" required>
+
+<label>Messaggio</label>
+<textarea id="messaggio" rows="5" required></textarea>
+
+<button type="submit">Invia su WhatsApp</button>
+</form>
+
+</div>
+
+</section>
+
+<footer>
+<p>
+<strong>HZ SRLS</strong><br>
+Via Claudia 5786, 41056 Savignano sul Panaro (MO)<br>
+Tel: +39 366 420 1255<br>
+Email: hzsrls2022@legalmail.it<br>
+P.IVA: 04055540365
+</p>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/393664201255">WhatsApp</a>
+
+<script>
+function inviaWhatsApp(){
+  var nome = document.getElementById("nome").value;
+  var tel = document.getElementById("telefono").value;
+  var msg = document.getElementById("messaggio").value;
+
+  var testo = "Nuova richiesta dal sito HZ SRLS:%0A"
+    + "Nome: " + nome + "%0A"
+    + "Telefono: " + tel + "%0A"
+    + "Messaggio: " + msg;
+
+  window.open("https://wa.me/393664201255?text=" + testo, "_blank");
+}
+</script>
 
 </body>
 </html>
